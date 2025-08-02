@@ -1,63 +1,58 @@
-<a href="https://github.com/TencentCloudBase/cloudbase-templates"><img src="https://main.qcloudimg.com/raw/9892a3212a49bdd65ba499f2da62ac23.png"></a>
+# Letter Admin PC
 
-# Vue 全栈应用示例
+这是信件管理系统的PC端管理后台。
 
-这个目录是基于云开发的一个 [Vue](https://cn.vuejs.org/) 全栈应用示例，包含 Vue + 云函数 + 静态网站部署，可以基于 **[CloudBase Framework](https://github.com/TencentCloudBase/cloudbase-framework)** 框架将项目一键部署到云开发环境
+## 功能特性
 
-## 线上演示地址
+- 信件管理
+- 用户管理
+- 系统设置
 
-[https://framework-1258016615.tcloudbaseapp.com/vue/](https://framework-1258016615.tcloudbaseapp.com/vue/)
+## 技术栈
 
-点击下方按钮使用 [CloudBase Framework](https://github.com/TencentCloudBase/cloudbase-framework) 可以在云端一键部署本项目到自己的云开发账号上。
+- React
+- TypeScript
+- Ant Design
 
-[![](https://main.qcloudimg.com/raw/67f5a389f1ac6f3b4d04c7256438e44f.svg)](https://console.cloud.tencent.com/tcb/env/index?action=CreateAndDeployCloudBaseProject&tdl_anchor=github&tdl_site=0&appUrl=https%3A%2F%2Fgithub.com%2FTencentCloudBase%2Fcloudbase-templates&workDir=vue&appName=vue)
+## 开发指南
 
-## 部署一个 Vue 全栈应用
+1. 安装依赖：`npm install`
+2. 启动开发服务器：`npm start`
+3. 构建生产版本：`npm run build`
 
-### 步骤一. 准备工作
+## 项目结构
 
-具体步骤请参照 [准备云开发环境和 CloudBase CLI 命令工具](https://github.com/TencentCloudBase/cloudbase-framework/blob/master/CLI_GUIDE.md)
-
-### 步骤二. 初始化应用示例
-
-在命令行执行
-
-```bash
-tcb new vue-app vue
+```
+letter-admin-pc/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── utils/
+│   └── App.tsx
+├── public/
+└── package.json
 ```
 
-### 步骤三. 一键部署
+## 部署说明
 
-进入到项目目录，在命令行执行
-
-```bash
-tcb framework deploy
-```
-
-## 开发命令及配置
+本项目支持多种部署方式：
 
 ### 本地开发
-
-```
+```bash
 npm run dev
 ```
 
-### 上线部署
-
+### 生产构建
+```bash
+npm run build
 ```
-npm run deploy
-```
 
-### Lint
-
-```
+### 代码检查
+```bash
 npm run lint
 ```
 
-### CloudBase Framework 相关开发配置
+## 相关链接
 
-查看 [CloudBase Framework 配置](https://github.com/TencentCloudBase/cloudbase-framework).
-
-### Vue 相关开发配置
-
-查看 [Configuration Reference](https://cli.vuejs.org/config/).
+- 主项目：[letter-help](https://github.com/Rockwc/letter-help)
+- 子模块管理工具：[docs/submodule-management.md](../docs/submodule-management.md)
